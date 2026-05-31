@@ -19,7 +19,7 @@ body {
 }
 
 /* Headline */
-h1 { text-align: center; margin: 16px 0 20px; }
+h1 { text-align: center; margin: 16px 0 20px; color: green; }
 
 /* Optional: general section spacing */
 section { margin: 0 0 28px; }
